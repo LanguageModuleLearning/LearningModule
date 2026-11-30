@@ -1,0 +1,10 @@
+{
+ "languages": [
+  {
+   "id": "russe",
+   "name": "Russe",
+   "title": "Le russe pas à pas",
+   "path": "russe/"
+  }
+ ]
+}

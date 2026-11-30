@@ -1,0 +1,1451 @@
+{
+ "id": "russe",
+ "name": "Russe",
+ "title": "Le russe pas à pas",
+ "native": "Ру́сский язы́к шаг за ша́гом",
+ "tagline": "7 mini-chapitres · 1 heure par jour maximum",
+ "logo": "Я",
+ "speech": {
+  "lang": "ru-RU",
+  "rate": 0.85,
+  "preferred_voices": [
+   "Milena",
+   "Katya",
+   "Yuri"
+  ],
+  "missing_voice_help": "Aucune voix russe installée. Sur iPad : Réglages › Accessibilité › Contenu énoncé › Voix › Русский."
+ },
+ "equivalents": [
+  [
+   "ё",
+   "е"
+  ]
+ ],
+ "style": "style.css",
+ "script_font": {
+  "family": "Marck Script",
+  "css": "https://fonts.googleapis.com/css2?family=Marck+Script&display=swap"
+ },
+ "week": {
+  "id": "S1",
+  "title": "Semaine 1 — Premiers pas",
+  "ru": "Пе́рвая неде́ля"
+ },
+ "writing_sets": [
+  {
+   "id": "ABC",
+   "label": "Alphabet",
+   "speak": false,
+   "items": [
+    {
+     "ru": "Аа Бб Вв Гг",
+     "fr": "alphabet (1)",
+     "ph": "",
+     "emo": "🔤"
+    },
+    {
+     "ru": "Дд Ее Ёё Жж",
+     "fr": "alphabet (2)",
+     "ph": "",
+     "emo": "🔤"
+    },
+    {
+     "ru": "Зз Ии Йй Кк",
+     "fr": "alphabet (3)",
+     "ph": "",
+     "emo": "🔤"
+    },
+    {
+     "ru": "Лл Мм Нн Оо",
+     "fr": "alphabet (4)",
+     "ph": "",
+     "emo": "🔤"
+    },
+    {
+     "ru": "Пп Рр Сс Тт",
+     "fr": "alphabet (5)",
+     "ph": "",
+     "emo": "🔤"
+    },
+    {
+     "ru": "Уу Фф Хх Цц",
+     "fr": "alphabet (6)",
+     "ph": "",
+     "emo": "🔤"
+    },
+    {
+     "ru": "Чч Шш Щщ ъ",
+     "fr": "alphabet (7)",
+     "ph": "",
+     "emo": "🔤"
+    },
+    {
+     "ru": "ы ь Ээ Юю Яя",
+     "fr": "alphabet (8)",
+     "ph": "",
+     "emo": "🔤"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "J0",
+   "file": "lecons/J0.html",
+   "day": null,
+   "title": "Mode d'emploi",
+   "ru": "Как учи́ться — Comment apprendre",
+   "sub": "Lisez ces deux pages une fois : elles expliquent pourquoi le livre est construit ainsi.",
+   "sections": [
+    "Le principe : un mini-chapitre par jour",
+    "Les 7 méthodes utilisées (et pourquoi)",
+    "Comment lire ce livre"
+   ],
+   "audio": [],
+   "anki": [],
+   "pdf": "pdf/J0_mode_emploi.pdf",
+   "vocab": [],
+   "exercises": 0,
+   "checks": 0
+  },
+  {
+   "id": "J1",
+   "file": "lecons/J1.html",
+   "day": 1,
+   "title": "Premières lettres, premiers mots",
+   "ru": "Пе́рвые бу́квы, пе́рвые слова́",
+   "sub": "Thème : « C'est quoi ? C'est qui ? » : montrer et nommer les choses autour de soi",
+   "sections": [
+    "1. L'alphabet, partie 1",
+    "2. Vocabulaire du jour",
+    "3. Règles du jour",
+    "4. Lecture",
+    "5. Bilan du jour",
+    "✅ Correction du Jour 1"
+   ],
+   "audio": [
+    {
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "src": "audio/J1_vocabulaire.mp3"
+    },
+    {
+     "kind": "lecture",
+     "label": "Lecture",
+     "src": "audio/J1_lecture.mp3"
+    }
+   ],
+   "anki": [
+    "anki/Russe_J1.apkg"
+   ],
+   "pdf": "pdf/Jour_1.pdf",
+   "vocab": [
+    {
+     "emo": "👍",
+     "ru": "да",
+     "ph": "[ da ]",
+     "fr": "oui",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👎",
+     "ru": "нет",
+     "ph": "[ niet ]",
+     "fr": "non",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👉",
+     "ru": "э́то",
+     "ph": "[ è -ta]",
+     "fr": "c'est, ce sont ; ceci",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🚫",
+     "ru": "не",
+     "ph": "[ni]",
+     "fr": "ne… pas (devant le mot nié)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "➕",
+     "ru": "и",
+     "ph": "[i]",
+     "fr": "et",
+     "freq": "★★★"
+    },
+    {
+     "emo": "↔️",
+     "ru": "а",
+     "ph": "[a]",
+     "fr": "et, alors que, mais (opposition)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "❓",
+     "ru": "кто",
+     "ph": "[ kto ]",
+     "fr": "qui",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🫴",
+     "ru": "вот",
+     "ph": "[ vot ]",
+     "fr": "voici, voilà",
+     "freq": "★★★"
+    },
+    {
+     "emo": "📍",
+     "ru": "тут",
+     "ph": "[ tout ]",
+     "fr": "ici",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🔭",
+     "ru": "там",
+     "ph": "[ tam ]",
+     "fr": "là-bas",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🏠",
+     "ru": "дом",
+     "ph": "[ dom ]",
+     "fr": "maison",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👩",
+     "ru": "ма́ма",
+     "ph": "[ ma -ma]",
+     "fr": "maman",
+     "freq": "★★"
+    },
+    {
+     "emo": "🐈",
+     "ru": "кот",
+     "ph": "[ kot ]",
+     "fr": "chat (mâle)",
+     "freq": "★"
+    },
+    {
+     "emo": "💧",
+     "ru": "вода́",
+     "ph": "[va- da ]",
+     "fr": "eau",
+     "freq": "★★"
+    },
+    {
+     "emo": "🧃",
+     "ru": "сок",
+     "ph": "[ sok ]",
+     "fr": "jus",
+     "freq": "★"
+    },
+    {
+     "emo": "👃",
+     "ru": "нос",
+     "ph": "[ nos ]",
+     "fr": "nez",
+     "freq": "★"
+    },
+    {
+     "emo": "👄",
+     "ru": "рот",
+     "ph": "[ rot ]",
+     "fr": "bouche",
+     "freq": "★"
+    },
+    {
+     "emo": "🚕",
+     "ru": "такси́",
+     "ph": "[tak- si ]",
+     "fr": "taxi",
+     "freq": "★"
+    },
+    {
+     "emo": "🚇",
+     "ru": "метро́",
+     "ph": "[mi- tro ]",
+     "fr": "métro",
+     "freq": "★"
+    },
+    {
+     "emo": "🎬",
+     "ru": "кино́",
+     "ph": "[ki- no ]",
+     "fr": "cinéma",
+     "freq": "★"
+    },
+    {
+     "emo": "🧑‍🎓",
+     "ru": "студе́нт",
+     "ph": "[stou- dient ]",
+     "fr": "étudiant",
+     "freq": "★"
+    }
+   ],
+   "exercises": 6,
+   "checks": 4
+  },
+  {
+   "id": "J2",
+   "file": "lecons/J2.html",
+   "day": 2,
+   "title": "Tout l'alphabet · Bonjour !",
+   "ru": "Весь алфави́т · Здра́вствуйте!",
+   "sub": "Thème : saluer, se présenter, demander comment ça va",
+   "sections": [
+    "0. Rappel actif",
+    "1. L'alphabet, partie 2",
+    "2. Vocabulaire du jour",
+    "3. Règles du jour",
+    "4. Lecture",
+    "5. Révision mélangée",
+    "6. Bilan du jour",
+    "✅ Correction du Jour 2"
+   ],
+   "audio": [
+    {
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "src": "audio/J2_vocabulaire.mp3"
+    },
+    {
+     "kind": "lecture",
+     "label": "Lecture",
+     "src": "audio/J2_lecture.mp3"
+    }
+   ],
+   "anki": [
+    "anki/Russe_J2.apkg"
+   ],
+   "pdf": "pdf/Jour_2.pdf",
+   "vocab": [
+    {
+     "emo": "🙋",
+     "ru": "я",
+     "ph": "[ ya ]",
+     "fr": "je, moi",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🫵",
+     "ru": "ты",
+     "ph": "[ ty ]",
+     "fr": "tu, toi",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🤝",
+     "ru": "вы",
+     "ph": "[ vy ]",
+     "fr": "vous",
+     "freq": "★★★"
+    },
+    {
+     "emo": "❔",
+     "ru": "что",
+     "ph": "[ chto ]",
+     "fr": "quoi, qu'est-ce que",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🗺️",
+     "ru": "где",
+     "ph": "[ gdié ]",
+     "fr": "où",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🔧",
+     "ru": "как",
+     "ph": "[ kak ]",
+     "fr": "comment",
+     "freq": "★★★"
+    },
+    {
+     "emo": "➕",
+     "ru": "о́чень",
+     "ph": "[ o -tchin']",
+     "fr": "très, beaucoup",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🟰",
+     "ru": "то́же",
+     "ph": "[ to -je]",
+     "fr": "aussi",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👍",
+     "ru": "хорошо́",
+     "ph": "[kha-ra- cho ]",
+     "fr": "bien, d'accord",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👋",
+     "ru": "Приве́т!",
+     "ph": "[pri- viet ]",
+     "fr": "Salut ! (à un ami)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🎩",
+     "ru": "Здра́вствуйте!",
+     "ph": "[ zdras -tvouï-tié]",
+     "fr": "Bonjour ! (poli)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🙏",
+     "ru": "Спаси́бо!",
+     "ph": "[spa- si -ba]",
+     "fr": "Merci !",
+     "freq": "★★"
+    },
+    {
+     "emo": "💁",
+     "ru": "Пожа́луйста",
+     "ph": "[pa- ja -lsta]",
+     "fr": "S'il vous plaît / De rien",
+     "freq": "★★"
+    },
+    {
+     "emo": "😅",
+     "ru": "Извини́те!",
+     "ph": "[iz-vi- ni -tié]",
+     "fr": "Excusez-moi !",
+     "freq": "★★"
+    },
+    {
+     "emo": "🏷️",
+     "ru": "Меня́ зову́т…",
+     "ph": "[mi- nia za- vout ]",
+     "fr": "Je m'appelle…",
+     "freq": "★★"
+    },
+    {
+     "emo": "❓",
+     "ru": "Как тебя́ зову́т?",
+     "ph": "[kak ti- bia za- vout ]",
+     "fr": "Comment tu t'appelles ?",
+     "freq": "★★"
+    },
+    {
+     "emo": "❓",
+     "ru": "Как вас зову́т?",
+     "ph": "[kak vas za- vout ]",
+     "fr": "Comment vous appelez-vous ?",
+     "freq": "★★"
+    },
+    {
+     "emo": "😊",
+     "ru": "Как дела́?",
+     "ph": "[kak di- la ]",
+     "fr": "Comment ça va ?",
+     "freq": "★★"
+    },
+    {
+     "emo": "😐",
+     "ru": "норма́льно",
+     "ph": "[nar- mal' -na]",
+     "fr": "ça va, normalement",
+     "freq": "★★"
+    },
+    {
+     "emo": "🤗",
+     "ru": "О́чень прия́тно!",
+     "ph": "[ o -tchin' pri- yat -na]",
+     "fr": "Enchanté(e) !",
+     "freq": "★★"
+    },
+    {
+     "emo": "✋",
+     "ru": "Пока́!",
+     "ph": "[pa- ka ]",
+     "fr": "Salut ! (en partant)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🚪",
+     "ru": "До свида́ния!",
+     "ph": "[da-svi- da -ni-ya]",
+     "fr": "Au revoir !",
+     "freq": "★★"
+    },
+    {
+     "emo": "👨",
+     "ru": "па́па",
+     "ph": "[ pa -pa]",
+     "fr": "papa",
+     "freq": "★★"
+    },
+    {
+     "emo": "🍵",
+     "ru": "чай",
+     "ph": "[ tchaï ]",
+     "fr": "thé",
+     "freq": "★★"
+    }
+   ],
+   "exercises": 9,
+   "checks": 4
+  },
+  {
+   "id": "J3",
+   "file": "lecons/J3.html",
+   "day": 3,
+   "title": "Ma famille · Le genre des noms",
+   "ru": "Моя́ семья́ · Род существи́тельных",
+   "sub": "Thème : présenter sa famille, dire « mon, ma, son, sa », dire « j'ai »",
+   "sections": [
+    "0. Rappel actif",
+    "1. Vocabulaire du jour",
+    "2. Règle 1 : le genre des noms",
+    "3. Règle 2 : il, elle… même pour les objets",
+    "4. Règle 3 : mon, ma, son, sa",
+    "5. Lecture",
+    "6. Révision mélangée",
+    "7. Bilan du jour",
+    "✅ Correction du Jour 3"
+   ],
+   "audio": [
+    {
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "src": "audio/J3_vocabulaire.mp3"
+    },
+    {
+     "kind": "lecture",
+     "label": "Lecture",
+     "src": "audio/J3_lecture.mp3"
+    }
+   ],
+   "anki": [
+    "anki/Russe_J3.apkg"
+   ],
+   "pdf": "pdf/Jour_3.pdf",
+   "vocab": [
+    {
+     "emo": "👨‍👩‍👧‍👦",
+     "ru": "семья́",
+     "ph": "[sim'- ya ]",
+     "fr": "famille (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "👩",
+     "ru": "мать",
+     "ph": "[ mat' ]",
+     "fr": "mère (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "👨",
+     "ru": "оте́ц",
+     "ph": "[a- tiets ]",
+     "fr": "père (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "👦",
+     "ru": "брат",
+     "ph": "[ brat ]",
+     "fr": "frère (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "👧",
+     "ru": "сестра́",
+     "ph": "[sis- tra ]",
+     "fr": "sœur (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🧒",
+     "ru": "сын",
+     "ph": "[ syn ]",
+     "fr": "fils (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "👧",
+     "ru": "дочь",
+     "ph": "[ dotch' ]",
+     "fr": "fille (enfant de…) (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🤵",
+     "ru": "муж",
+     "ph": "[ mouch ]",
+     "fr": "mari (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "👰",
+     "ru": "жена́",
+     "ph": "[ji- na ]",
+     "fr": "épouse, femme (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "👵",
+     "ru": "ба́бушка",
+     "ph": "[ ba -bouch-ka]",
+     "fr": "grand-mère (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "👴",
+     "ru": "де́душка",
+     "ph": "[ dié -douch-ka]",
+     "fr": "grand-père (m !)",
+     "freq": "★"
+    },
+    {
+     "emo": "👶",
+     "ru": "ребёнок",
+     "ph": "[ri- bio -nak]",
+     "fr": "enfant (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🧒🧒",
+     "ru": "де́ти",
+     "ph": "[ dié -ti]",
+     "fr": "enfants (pluriel)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🧑‍🤝‍🧑",
+     "ru": "друг",
+     "ph": "[ drouk ]",
+     "fr": "ami (m)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👭",
+     "ru": "подру́га",
+     "ph": "[pa- drou -ga]",
+     "fr": "amie (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "👉",
+     "ru": "он / она́ / оно́",
+     "ph": "[on / a- na / a- no ]",
+     "fr": "il / elle / « il » neutre",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👥",
+     "ru": "они́",
+     "ph": "[a- ni ]",
+     "fr": "ils, elles",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🫴",
+     "ru": "мой / моя́ / моё / мои́",
+     "ph": "[moï / ma- ya / ma- yo / ma- i ]",
+     "fr": "mon / ma / mon (n) / mes",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🫵",
+     "ru": "твой / твоя́ / твоё / твои́",
+     "ph": "[tvoï / tva- ya …]",
+     "fr": "ton / ta / ton (n) / tes",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👨",
+     "ru": "его́",
+     "ph": "[yi- vo ]",
+     "fr": "son, sa, ses (à lui)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👩",
+     "ru": "её",
+     "ph": "[yi- yo ]",
+     "fr": "son, sa, ses (à elle)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🎁",
+     "ru": "У меня́ есть…",
+     "ph": "[ou mi- nia yest' ]",
+     "fr": "J'ai…",
+     "freq": "★★★"
+    }
+   ],
+   "exercises": 8,
+   "checks": 4
+  },
+  {
+   "id": "J4",
+   "file": "lecons/J4.html",
+   "day": 4,
+   "title": "Fruits et légumes · Le pluriel",
+   "ru": "Фру́кты и о́вощи · Мно́жественное число́",
+   "sub": "Thème : au marché. Nommer les fruits et légumes, compter jusqu'à 10",
+   "sections": [
+    "0. Rappel actif",
+    "1. Vocabulaire du jour",
+    "2. Règle 1 : le pluriel des noms",
+    "3. Règle 2 : « un, une » et les nombres",
+    "4. Lecture",
+    "5. Révision mélangée",
+    "6. Bilan du jour",
+    "✅ Correction du Jour 4"
+   ],
+   "audio": [
+    {
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "src": "audio/J4_vocabulaire.mp3"
+    },
+    {
+     "kind": "lecture",
+     "label": "Lecture",
+     "src": "audio/J4_lecture.mp3"
+    }
+   ],
+   "anki": [
+    "anki/Russe_J4.apkg"
+   ],
+   "pdf": "pdf/Jour_4.pdf",
+   "vocab": [
+    {
+     "emo": "🍎",
+     "ru": "я́блоко",
+     "ph": "[ ya -bla-ka]",
+     "fr": "pomme (n)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍐",
+     "ru": "гру́ша",
+     "ph": "[ grou -cha]",
+     "fr": "poire (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍌",
+     "ru": "бана́н",
+     "ph": "[ba- nan ]",
+     "fr": "banane (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍊",
+     "ru": "апельси́н",
+     "ph": "[a-pil'- sin ]",
+     "fr": "orange (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍋",
+     "ru": "лимо́н",
+     "ph": "[li- mon ]",
+     "fr": "citron (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍈",
+     "ru": "ды́ня",
+     "ph": "[ dy -nia]",
+     "fr": "melon (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍇",
+     "ru": "виногра́д",
+     "ph": "[vi-na- grat ]",
+     "fr": "raisin (m, collectif)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍓",
+     "ru": "клубни́ка",
+     "ph": "[kloub- ni -ka]",
+     "fr": "fraises (f, collectif)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍅",
+     "ru": "помидо́р",
+     "ph": "[pa-mi- dor ]",
+     "fr": "tomate (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥒",
+     "ru": "огуре́ц",
+     "ph": "[a-gou- riets ]",
+     "fr": "concombre (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥕",
+     "ru": "морко́вь",
+     "ph": "[mar- kof' ]",
+     "fr": "carottes (f, collectif)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥕",
+     "ru": "морко́вка",
+     "ph": "[mar- kof -ka]",
+     "fr": "une carotte (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥔",
+     "ru": "карто́шка",
+     "ph": "[kar- toch -ka]",
+     "fr": "pommes de terre (f, collectif)",
+     "freq": "★"
+    },
+    {
+     "emo": "🧅",
+     "ru": "лук",
+     "ph": "[ louk ]",
+     "fr": "oignon(s) (m, collectif)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥬",
+     "ru": "капу́ста",
+     "ph": "[ka- pous -ta]",
+     "fr": "chou (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🧺",
+     "ru": "фру́кты",
+     "ph": "[ frouk -ty]",
+     "fr": "fruits (pluriel)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥗",
+     "ru": "о́вощи",
+     "ph": "[ o -va-ch'i]",
+     "fr": "légumes (pluriel)",
+     "freq": "★"
+    },
+    {
+     "emo": "🏪",
+     "ru": "ры́нок",
+     "ph": "[ ry -nak]",
+     "fr": "marché (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🛒",
+     "ru": "магази́н",
+     "ph": "[ma-ga- zin ]",
+     "fr": "magasin (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🔢",
+     "ru": "ско́лько?",
+     "ph": "[ skol' -ka]",
+     "fr": "combien ?",
+     "freq": "★★★"
+    },
+    {
+     "emo": "⚖️",
+     "ru": "и́ли",
+     "ph": "[ i -li]",
+     "fr": "ou",
+     "freq": "★★★"
+    }
+   ],
+   "exercises": 7,
+   "checks": 3
+  },
+  {
+   "id": "J5",
+   "file": "lecons/J5.html",
+   "day": 5,
+   "title": "Que fais-tu ? · Les verbes (1 re conjugaison)",
+   "ru": "Что ты де́лаешь? · Пе́рвое спряже́ние",
+   "sub": "Thème : les activités du quotidien et les loisirs",
+   "sections": [
+    "0. Rappel actif",
+    "1. Vocabulaire du jour",
+    "2. Règle 1 : les pronoms personnels",
+    "3. Règle 2 : la 1 re conjugaison",
+    "4. Lecture",
+    "5. Révision mélangée",
+    "6. Bilan du jour",
+    "✅ Correction du Jour 5"
+   ],
+   "audio": [
+    {
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "src": "audio/J5_vocabulaire.mp3"
+    },
+    {
+     "kind": "lecture",
+     "label": "Lecture",
+     "src": "audio/J5_lecture.mp3"
+    }
+   ],
+   "anki": [
+    "anki/Russe_J5.apkg"
+   ],
+   "pdf": "pdf/Jour_5.pdf",
+   "vocab": [
+    {
+     "emo": "🛠️",
+     "ru": "де́лать",
+     "ph": "[ dié -lat']",
+     "fr": "faire",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🧠",
+     "ru": "знать",
+     "ph": "[ znat' ]",
+     "fr": "savoir, connaître",
+     "freq": "★★★"
+    },
+    {
+     "emo": "💡",
+     "ru": "понима́ть",
+     "ph": "[pa-ni- mat' ]",
+     "fr": "comprendre",
+     "freq": "★★★"
+    },
+    {
+     "emo": "💼",
+     "ru": "рабо́тать",
+     "ph": "[ra- bo -tat']",
+     "fr": "travailler",
+     "freq": "★★"
+    },
+    {
+     "emo": "📖",
+     "ru": "чита́ть",
+     "ph": "[tchi- tat' ]",
+     "fr": "lire",
+     "freq": "★★"
+    },
+    {
+     "emo": "🎧",
+     "ru": "слу́шать",
+     "ph": "[ slou -chat']",
+     "fr": "écouter",
+     "freq": "★★"
+    },
+    {
+     "emo": "⚽",
+     "ru": "игра́ть",
+     "ph": "[i- grat' ]",
+     "fr": "jouer",
+     "freq": "★★"
+    },
+    {
+     "emo": "🚶",
+     "ru": "гуля́ть",
+     "ph": "[gou- liat' ]",
+     "fr": "se promener",
+     "freq": "★"
+    },
+    {
+     "emo": "🛋️",
+     "ru": "отдыха́ть",
+     "ph": "[at-dy- khat' ]",
+     "fr": "se reposer",
+     "freq": "★"
+    },
+    {
+     "emo": "👥",
+     "ru": "мы",
+     "ph": "[ my ]",
+     "fr": "nous",
+     "freq": "★★★"
+    },
+    {
+     "emo": "⏱️",
+     "ru": "сейча́с",
+     "ph": "[si- tchas ]",
+     "fr": "maintenant",
+     "freq": "★★★"
+    },
+    {
+     "emo": "📅",
+     "ru": "сего́дня",
+     "ph": "[si- vo -dnia]",
+     "fr": "aujourd'hui",
+     "freq": "★★★"
+    },
+    {
+     "emo": "♾️",
+     "ru": "всегда́",
+     "ph": "[fsig- da ]",
+     "fr": "toujours",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🔁",
+     "ru": "ча́сто",
+     "ph": "[ tcha -sta]",
+     "fr": "souvent",
+     "freq": "★★"
+    },
+    {
+     "emo": "🎲",
+     "ru": "иногда́",
+     "ph": "[i-nag- da ]",
+     "fr": "parfois",
+     "freq": "★★"
+    },
+    {
+     "emo": "🏠",
+     "ru": "до́ма",
+     "ph": "[ do -ma]",
+     "fr": "à la maison",
+     "freq": "★★"
+    },
+    {
+     "emo": "🤏",
+     "ru": "немно́го",
+     "ph": "[ni- mno -ga]",
+     "fr": "un peu",
+     "freq": "★★"
+    },
+    {
+     "emo": "🇷🇺",
+     "ru": "по-ру́сски",
+     "ph": "[pa- rous -ki]",
+     "fr": "en russe",
+     "freq": "★★"
+    },
+    {
+     "emo": "🇫🇷",
+     "ru": "по-францу́зски",
+     "ph": "[pa-fran- tsous -ki]",
+     "fr": "en français",
+     "freq": "★"
+    },
+    {
+     "emo": "📻",
+     "ru": "ра́дио",
+     "ph": "[ ra -di-o]",
+     "fr": "radio (n, invariable)",
+     "freq": "★"
+    },
+    {
+     "emo": "📄",
+     "ru": "текст",
+     "ph": "[ tiekst ]",
+     "fr": "texte (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🤷",
+     "ru": "Я не зна́ю.",
+     "ph": "[ya ni zna -you]",
+     "fr": "Je ne sais pas.",
+     "freq": "★★★"
+    }
+   ],
+   "exercises": 7,
+   "checks": 3
+  },
+  {
+   "id": "J6",
+   "file": "lecons/J6.html",
+   "day": 6,
+   "title": "À la maison · Le locatif (prépositionnel)",
+   "ru": "До́ма · Предло́жный паде́ж",
+   "sub": "Thème : la maison et les meubles. Dire où se trouvent les choses (et le chat !)",
+   "sections": [
+    "0. Rappel actif",
+    "1. Vocabulaire du jour",
+    "2. Règle 1 : le prépositionnel",
+    "3. Règle 2 : в ou на ?",
+    "4. Règle 3 : « il y a… » et l'ordre des mots",
+    "5. Lecture",
+    "6. Révision mélangée",
+    "7. Bilan du jour",
+    "✅ Correction du Jour 6"
+   ],
+   "audio": [
+    {
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "src": "audio/J6_vocabulaire.mp3"
+    },
+    {
+     "kind": "lecture",
+     "label": "Lecture",
+     "src": "audio/J6_lecture.mp3"
+    }
+   ],
+   "anki": [
+    "anki/Russe_J6.apkg"
+   ],
+   "pdf": "pdf/Jour_6.pdf",
+   "vocab": [
+    {
+     "emo": "📍",
+     "ru": "в",
+     "ph": "[v]",
+     "fr": "dans, à, en",
+     "freq": "★★★"
+    },
+    {
+     "emo": "⬇️",
+     "ru": "на",
+     "ph": "[na]",
+     "fr": "sur, à",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🏡",
+     "ru": "жить",
+     "ph": "[ jyt' ]",
+     "fr": "vivre, habiter",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🏙️",
+     "ru": "го́род",
+     "ph": "[ go -rat]",
+     "fr": "ville (m)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "💼",
+     "ru": "рабо́та",
+     "ph": "[ra- bo -ta]",
+     "fr": "travail (f)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🛣️",
+     "ru": "у́лица",
+     "ph": "[ ou -li-tsa]",
+     "fr": "rue (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🏢",
+     "ru": "кварти́ра",
+     "ph": "[kvar- ti -ra]",
+     "fr": "appartement (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🚪",
+     "ru": "ко́мната",
+     "ph": "[ kom -na-ta]",
+     "fr": "pièce, chambre (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🍳",
+     "ru": "ку́хня",
+     "ph": "[ koukh -nia]",
+     "fr": "cuisine (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🏫",
+     "ru": "шко́ла",
+     "ph": "[ chko -la]",
+     "fr": "école (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🪟",
+     "ru": "окно́",
+     "ph": "[ak- no ]",
+     "fr": "fenêtre (n)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🍽️",
+     "ru": "стол",
+     "ph": "[ stol ]",
+     "fr": "table (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🪑",
+     "ru": "стул",
+     "ph": "[ stoul ]",
+     "fr": "chaise (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🛋️",
+     "ru": "дива́н",
+     "ph": "[di- van ]",
+     "fr": "canapé (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🛏️",
+     "ru": "крова́ть",
+     "ph": "[kra- vat' ]",
+     "fr": "lit (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🗄️",
+     "ru": "шкаф",
+     "ph": "[ chkaf ]",
+     "fr": "armoire, placard (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🧊",
+     "ru": "холоди́льник",
+     "ph": "[kha-la- dil' -nik]",
+     "fr": "réfrigérateur (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "📚",
+     "ru": "по́лка",
+     "ph": "[ pol -ka]",
+     "fr": "étagère (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🟫",
+     "ru": "пол",
+     "ph": "[ pol ]",
+     "fr": "sol, plancher (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🌳",
+     "ru": "сад",
+     "ph": "[ sat ]",
+     "fr": "jardin (m)",
+     "freq": "★"
+    }
+   ],
+   "exercises": 7,
+   "checks": 4
+  },
+  {
+   "id": "J7",
+   "file": "lecons/J7.html",
+   "day": 7,
+   "title": "J'aime ! · 2 e conjugaison et accusatif · Bilan",
+   "ru": "Я люблю́! · Второ́е спряже́ние и вини́тельный паде́ж",
+   "sub": "Thème : la nourriture et les goûts. Bilan de la semaine",
+   "sections": [
+    "0. Rappel actif",
+    "1. Vocabulaire du jour",
+    "2. Règle 1 : la 2 e conjugaison",
+    "3. Règle 2 : l'accusatif (le complément d'objet)",
+    "4. Lecture",
+    "5. Grand bilan de la semaine",
+    "6. Bilan du jour",
+    "✅ Correction du Jour 7"
+   ],
+   "audio": [
+    {
+     "kind": "vocabulaire",
+     "label": "Vocabulaire",
+     "src": "audio/J7_vocabulaire.mp3"
+    },
+    {
+     "kind": "lecture",
+     "label": "Lecture",
+     "src": "audio/J7_lecture.mp3"
+    }
+   ],
+   "anki": [
+    "anki/Russe_J7.apkg"
+   ],
+   "pdf": "pdf/Jour_7.pdf",
+   "vocab": [
+    {
+     "emo": "🗣️",
+     "ru": "говори́ть",
+     "ph": "[ga-va- rit' ]",
+     "fr": "parler, dire",
+     "freq": "★★★"
+    },
+    {
+     "emo": "👀",
+     "ru": "смотре́ть",
+     "ph": "[sma- triet' ]",
+     "fr": "regarder",
+     "freq": "★★★"
+    },
+    {
+     "emo": "❤️",
+     "ru": "люби́ть",
+     "ph": "[liou- bit' ]",
+     "fr": "aimer",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🙏",
+     "ru": "хоте́ть",
+     "ph": "[kha- tiet' ]",
+     "fr": "vouloir",
+     "freq": "★★★"
+    },
+    {
+     "emo": "📕",
+     "ru": "кни́га",
+     "ph": "[ kni -ga]",
+     "fr": "livre (f)",
+     "freq": "★★★"
+    },
+    {
+     "emo": "🎵",
+     "ru": "му́зыка",
+     "ph": "[ mou -zy-ka]",
+     "fr": "musique (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🎞️",
+     "ru": "фильм",
+     "ph": "[ fil'm ]",
+     "fr": "film (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "📺",
+     "ru": "телеви́зор",
+     "ph": "[ti-li- vi -zar]",
+     "fr": "télévision (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🍞",
+     "ru": "хлеб",
+     "ph": "[ khliep ]",
+     "fr": "pain (m)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🐟",
+     "ru": "ры́ба",
+     "ph": "[ ry -ba]",
+     "fr": "poisson (f)",
+     "freq": "★★"
+    },
+    {
+     "emo": "🥩",
+     "ru": "мя́со",
+     "ph": "[ mia -sa]",
+     "fr": "viande (n)",
+     "freq": "★"
+    },
+    {
+     "emo": "🧀",
+     "ru": "сыр",
+     "ph": "[ syr ]",
+     "fr": "fromage (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥣",
+     "ru": "ка́ша",
+     "ph": "[ ka -cha]",
+     "fr": "bouillie de céréales, porridge (f)",
+     "freq": "★"
+    },
+    {
+     "emo": "🍲",
+     "ru": "суп",
+     "ph": "[ soup ]",
+     "fr": "soupe (m)",
+     "freq": "★"
+    },
+    {
+     "emo": "🥛",
+     "ru": "молоко́",
+     "ph": "[ma-la- ko ]",
+     "fr": "lait (n)",
+     "freq": "★"
+    },
+    {
+     "emo": "☕",
+     "ru": "ко́фе",
+     "ph": "[ ko -fié]",
+     "fr": "café (m !, invariable)",
+     "freq": "★★"
+    },
+    {
+     "emo": "😋",
+     "ru": "вку́сно",
+     "ph": "[ fkous -na]",
+     "fr": "c'est bon, délicieux",
+     "freq": "★"
+    },
+    {
+     "emo": "🤗",
+     "ru": "Я тебя́ люблю́.",
+     "ph": "[ya ti- bia liou- bliou ]",
+     "fr": "Je t'aime.",
+     "freq": "★★"
+    }
+   ],
+   "exercises": 8,
+   "checks": 3
+  }
+ ],
+ "decks": {
+  "week": "anki/Russe_Semaine1.apkg"
+ },
+ "offline": [
+  "style.css",
+  "lecons/J0.html",
+  "lecons/J1.html",
+  "lecons/J2.html",
+  "lecons/J3.html",
+  "lecons/J4.html",
+  "lecons/J5.html",
+  "lecons/J6.html",
+  "lecons/J7.html",
+  "audio/J1_lecture.mp3",
+  "audio/J1_vocabulaire.mp3",
+  "audio/J2_lecture.mp3",
+  "audio/J2_vocabulaire.mp3",
+  "audio/J3_lecture.mp3",
+  "audio/J3_vocabulaire.mp3",
+  "audio/J4_lecture.mp3",
+  "audio/J4_vocabulaire.mp3",
+  "audio/J5_lecture.mp3",
+  "audio/J5_vocabulaire.mp3",
+  "audio/J6_lecture.mp3",
+  "audio/J6_vocabulaire.mp3",
+  "audio/J7_lecture.mp3",
+  "audio/J7_vocabulaire.mp3",
+  "anki/Russe_J1.apkg",
+  "anki/Russe_J2.apkg",
+  "anki/Russe_J3.apkg",
+  "anki/Russe_J4.apkg",
+  "anki/Russe_J5.apkg",
+  "anki/Russe_J6.apkg",
+  "anki/Russe_J7.apkg",
+  "anki/Russe_Semaine1.apkg"
+ ],
+ "version": "8867fa95ee"
+}

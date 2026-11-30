@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cours de langues</title>
+<meta name="description" content="Cours de langues interactifs : leçons, audio, exercices corrigés, écriture au stylet et paquets Anki.">
+<meta name="theme-color" content="#1d3557">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Langues">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<!-- La feuille de style de la langue et sa police cursive sont ajoutées ici par js/app.js -->
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="home-link" href="#accueil" aria-label="Accueil"><span class="logo" id="logo">·</span><span class="brand" id="brand">Cours de langues</span></a>
+    <nav class="tabs" aria-label="Navigation">
+      <a href="#accueil" data-tab="accueil">Leçons</a>
+      <a href="#ecriture" data-tab="ecriture">Écriture</a>
+      <a href="#anki" data-tab="anki">Anki</a>
+    </nav>
+  </div>
+</header>
+<main id="view" tabindex="-1"></main>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="js/pad.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
